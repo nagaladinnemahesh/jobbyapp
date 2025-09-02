@@ -1,0 +1,356 @@
+.job-item-details-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  align-items: center;
+  background-color: #000000;
+}
+.job-item-details-content {
+  display: flex;
+  flex-direction: column;
+  background-color: #202020;
+  padding: 25px;
+  border-radius: 15px;
+  margin: 20px;
+}
+@media screen and (min-width: 768px) {
+  .job-item-details-content {
+    margin: 50px;
+    padding: 30px;
+  }
+}
+.title-rating-location-container {
+  display: flex;
+  flex-direction: row;
+}
+.job-details-logo {
+  width: 70px;
+  height: 70px;
+  margin-right: 20px;
+}
+.title-rating-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.job-details-title {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: 'Roboto';
+  margin-bottom: 0px;
+}
+.rating-container {
+  display: flex;
+  align-items: center;
+  padding-top: 0px;
+}
+.job-details-rating-icon {
+  color: #fbbf24;
+  font-size: 18px;
+  margin-right: 10px;
+}
+.job-details-rating {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Roboto';
+}
+.location-type-package-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.location-type-container {
+  display: flex;
+  flex-direction: row;
+}
+.job-details-location-container {
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+  padding-left: 5px;
+}
+.job-details-location-icon {
+  color: #ffffff;
+  font-size: 22px;
+  margin-right: 6px;
+}
+.job-details-location {
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Roboto';
+}
+.job-details-job-type-container {
+  display: flex;
+  align-items: center;
+  padding-left: 5px;
+}
+.job-details-briefcase-icon {
+  color: #ffffff;
+  font-size: 22px;
+  margin-right: 10px;
+}
+.job-details-job-type {
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Roboto';
+}
+.job-details-package {
+  color: #ffffff;
+  font-size: 18px;
+  font-family: 'Roboto';
+  font-weight: 500;
+}
+.job-details-link-visit {
+  color: #4f46e5;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: 'Roboto';
+  margin-left: 5px;
+}
+.job-details-link-icon {
+  color: #4f46e5;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: 'Roboto';
+}
+.job-details-skills-container {
+  display: flex;
+  flex-direction: column;
+}
+.job-details-skills-heading {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+}
+.job-details-skills-list-container {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 0px;
+}
+.job-details-skill-item {
+  display: flex;
+  align-items: center;
+  margin-right: 40px;
+  margin-bottom: 20px;
+  width: 120px;
+}
+.job-details-skill-image {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+}
+.job-details-skill-name {
+  color: #ffffff;
+  font-size: 16px;
+  font-family: 'Roboto';
+}
+.job-details-life-at-company-container {
+  display: flex;
+  flex-direction: column;
+}
+@media screen and (min-width: 768px) {
+  .job-details-life-at-company-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+.job-details-life-at-company-heading {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.job-details-life-at-company-description {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.8;
+  font-family: 'Roboto';
+  margin-bottom: 20px;
+}
+.job-details-life-at-company-image {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+@media screen and (min-width: 768px) {
+  .job-details-life-at-company-image {
+    width: 50%;
+    height: 250px;
+  }
+}
+.similar-jobs-container {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+}
+@media screen and (min-width: 768px) {
+  .similar-jobs-container {
+    margin: 50px;
+  }
+}
+.similar-jobs-heading {
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: bold;
+  font-family: 'Roboto';
+}
+.similar-jobs-list-container {
+  list-style-type: none;
+  padding-left: 0px;
+  display: flex;
+  flex-direction: column;
+}
+@media screen and (min-width: 768px) {
+  .similar-jobs-list-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+.failure-image {
+  width: 90%;
+  max-width: 450px;
+}
+.failure-heading {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 28px;
+  font-weight: bold;
+}
+.failure-description {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 16px;
+  max-width: 400px;
+  text-align: center;
+}
+.retry-button {
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  outline: none;
+}
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+.similar-job-item {
+  display: flex;
+  flex-direction: column;
+  background-color: #202020;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  margin-top: 10px;
+  width: 100%;
+}
+@media screen and (min-width: 768px) {
+  .similar-job-item {
+    width: 30%;
+    margin-right: 20px;
+  }
+}
+.similar-job-logo-title-container {
+  display: flex;
+  align-items: center;
+}
+.similar-job-company-logo {
+  width: 60px;
+  height: 60px;
+  margin-right: 15px;
+}
+.similar-job-title {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Roboto';
+  margin-bottom: 0px;
+}
+.similar-job-rating-container {
+  display: flex;
+  align-items: center;
+  padding-top: 0px;
+}
+.similar-job-rating-icon {
+  color: #fbbf24;
+  font-size: 16px;
+  margin-right: 8px;
+}
+.similar-job-rating-heading {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: 'Roboto';
+}
+.similar-job-description-heading {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+.similar-job-description {
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.8;
+  font-family: 'Roboto';
+  margin-bottom: 20px;
+}
+.similar-job-location-type-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.similar-job-location-container {
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+  padding-left: 5px;
+}
+.similar-job-location-icon {
+  color: #ffffff;
+  font-size: 18px;
+  margin-right: 6px;
+}
+.similar-job-location {
+  color: #ffffff;
+  font-size: 13px;
+  font-family: 'Roboto';
+}
+.similar-job-type-container {
+  display: flex;
+  align-items: center;
+  padding-left: 5px;
+}
+.similar-job-briefcase-icon {
+  color: #ffffff;
+  font-size: 18px;
+  margin-right: 10px;
+}
+.similar-job-job-type {
+  color: #ffffff;
+  font-size: 13px;
+  font-family: 'Roboto';
+}
